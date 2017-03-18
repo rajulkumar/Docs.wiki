@@ -1,3 +1,4 @@
+
 Welcome to the Docs wiki!
 
-[Scala Installation on Ubutnu]
+[ Scala Installation on Ubutnu ]
