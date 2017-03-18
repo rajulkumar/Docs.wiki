@@ -30,7 +30,8 @@ SPARK_HOME=<location of the dir created in the prev step>
 export PATH=$SPARK_HOME/bin:$PATH
 ```
 
-* ```
+* source the bashrc file to load the changes to the shell
+```
 source ~/.bashrc
 ```
 
