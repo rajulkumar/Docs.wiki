@@ -11,6 +11,7 @@
         * yum install openstack-packstack.noarch
 	
 	* packstack --gen-answer-file=<ANSWER_FILE>
+           This will generate and answer file with all the required initial configurations. Modify this file for the required services and configs to set during installation.
 	
 	* configure mariaDB repo if not present and requires an installation. Copy the below text to /etc/yum.repos.d in a file called MAriaDB.repo  
         [mariadb]   
