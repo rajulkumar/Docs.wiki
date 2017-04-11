@@ -1,6 +1,8 @@
 
 Welcome to the Docs wiki!
 
-[[Scala installation on Ubuntu]]
+**OpenStack**
+[[Packstack installation on CentOS]]
 
+[[Scala installation on Ubuntu]]
 [[Spark installation on Ubuntu]]
