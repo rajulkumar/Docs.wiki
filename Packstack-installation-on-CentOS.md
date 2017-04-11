@@ -3,7 +3,8 @@
 
 2. install the openstack repo
 	* yum install centos-release-openstack-ocata.noarch
-	  Change the version name to the required version
+
+	  Change the version name to the required version    
 
         * yum update -y
 	
