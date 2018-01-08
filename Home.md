@@ -5,6 +5,10 @@ Welcome to the Docs wiki!
 
 [[Packstack installation on CentOS]]
 
+**MongoDB**
+
+[[Install MongoDB on Centos7]]
+
 **BigData**
 
 [[Scala installation on Ubuntu]]   
